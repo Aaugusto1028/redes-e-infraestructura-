@@ -1,0 +1,10 @@
+network:
+  ethernets:
+    enp0s3:
+      match:
+        macaddress: 08:00:27:3e:0e:15
+      set-name: enp0s3
+      dhcp4: no
+      addresses:
+        - 192.168.1.10/24
+  version: 2

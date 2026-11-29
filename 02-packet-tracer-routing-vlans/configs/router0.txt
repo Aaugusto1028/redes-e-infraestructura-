@@ -1,0 +1,21 @@
+enable
+configure terminal
+!
+interface fastethernet 0/0
+ ip address 192.168.40.1 255.255.255.0
+ no shutdown
+exit
+!
+interface serial 0/1/0
+ ip address 192.168.0.1 255.255.255.0
+ clock rate 64000
+ no shutdown
+exit
+!
+router rip
+ network 192.168.40.0
+ network 192.168.0.0
+exit
+!
+end
+write memory

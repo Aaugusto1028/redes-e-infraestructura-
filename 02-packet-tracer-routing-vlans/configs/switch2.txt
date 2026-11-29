@@ -1,0 +1,26 @@
+enable
+configure terminal
+!
+vlan 10
+ name vlan10
+exit
+vlan 20
+ name vlan20
+exit
+!
+interface fastethernet 0/2
+ switchport mode access
+ switchport access vlan 10
+exit
+!
+interface fastethernet 0/3
+ switchport mode access
+ switchport access vlan 20
+exit
+!
+interface fastethernet 0/1
+ switchport mode trunk
+exit
+!
+end
+write memory
