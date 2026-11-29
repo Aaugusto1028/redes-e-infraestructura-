@@ -34,5 +34,3 @@ Simulación en **Cisco Packet Tracer** de una red interconectada por tres router
 
 1. **Tablas de enrutamiento (`show ip route`):** Se verificó la convergencia de RIP en los tres routers, aprendiendo las subredes remotas con distancia administrativa `[120/1]` a un salto y `[120/2]` entre extremos (`192.168.40.0/24` $\leftrightarrow$ `192.168.10.0/24` y `192.168.20.0/24`).
 2. **Pruebas ICMP de extremo a extremo (`ping`):** Comunicación exitosa entre VLANs (`Pc0` `192.168.10.10` $\rightarrow$ `Pc1` `192.168.20.10`) y entre redes separadas por dos saltos seriales (`Pc0` $\rightarrow$ `Pc5` `192.168.40.11` con decremento de TTL acorde a los saltos de enrutamiento).
-```[cite: 3, 5, 6, 7, 11, 12, 13, 15, 16, 17, 18, 71]
-
