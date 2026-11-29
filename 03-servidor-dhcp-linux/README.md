@@ -41,5 +41,4 @@ Para validar el funcionamiento del protocolo se capturó el tráfico en el servi
 Mediante `ip a` y `resolvectl status` se verificó la asignación efectiva de la IP `192.168.1.100/24`, el tiempo de validez del *lease* (`valid_lft`) y la resolución DNS configurada:
 
 ![Verificación IP y DNS en cliente](./captures/cliente-ip-dns.png)
-```[cite: 33, 34, 35, 36, 72]
 
