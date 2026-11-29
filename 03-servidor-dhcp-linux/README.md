@@ -43,4 +43,3 @@ Mediante `ip a` y `resolvectl status` se verificó la asignación efectiva de la
 ![Verificación IP y DNS en cliente](./captures/cliente-ip-dns.png)
 ```[cite: 33, 34, 35, 36, 72]
 
-¿Con cuál seguimos ahora: con el **TP5** (`02-packet-tracer-routing-vlans`) o con el **TP7** de IPFire (`04-firewall-ipfire-acls`)?

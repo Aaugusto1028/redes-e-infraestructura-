@@ -36,4 +36,3 @@ Simulación en **Cisco Packet Tracer** de una red interconectada por tres router
 2. **Pruebas ICMP de extremo a extremo (`ping`):** Comunicación exitosa entre VLANs (`Pc0` `192.168.10.10` $\rightarrow$ `Pc1` `192.168.20.10`) y entre redes separadas por dos saltos seriales (`Pc0` $\rightarrow$ `Pc5` `192.168.40.11` con decremento de TTL acorde a los saltos de enrutamiento).
 ```[cite: 3, 5, 6, 7, 11, 12, 13, 15, 16, 17, 18, 71]
 
-Con esto ya tenés los **4 `README.md` internos**, el **`README.md` raíz** y todos los **`configs/`** listos. Solo te queda crear el repo en GitHub (`redes-e-infraestructura`), acomodar las carpetas y hacer `git push`.

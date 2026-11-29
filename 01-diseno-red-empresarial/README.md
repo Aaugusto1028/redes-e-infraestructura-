@@ -51,11 +51,3 @@ Se asignó una subred privada `/24` completa por cada VLAN dentro del bloque `19
 ```[cite: 25, 26, 27, 28, 29, 30, 31]
 
 ---
-
-### Checklist final para subir el repo a GitHub (`Aaugusto1028/redes-e-infraestructura`)
-
-1. **`.gitignore` en la raíz:**
-   ```gitignore
-   *.bak
-   .DS_Store
-   Thumbs.db
