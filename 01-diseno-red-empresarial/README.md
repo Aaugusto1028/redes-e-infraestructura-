@@ -48,6 +48,4 @@ Se asignó una subred privada `/24` completa por cada VLAN dentro del bloque `19
 ### Criterios de Diseño Aplicados
 * **Simplicidad frente a VLSM:** Al contar con 256 bloques `/24` disponibles en `192.168.0.0/16` (251 libres para expansión), se priorizó un esquema autodescriptivo (`VLAN X` $\rightarrow$ `192.168.X.0/24`) por sobre el subneteo de longitud variable.
 * **Asignación estática en infraestructura:** Servidores e impresoras de red operan con IP fija en el rango bajo para garantizar disponibilidad y evitar fallos en colas de impresión.
-```[cite: 25, 26, 27, 28, 29, 30, 31]
 
----
